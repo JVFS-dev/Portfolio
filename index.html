@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meu Portfólio | Desenvolvedor</title>
+  <meta name="description" content="Portfólio pessoal para projetos de programação, software e sites." />
+  <link rel="icon" type="image/x-icon" href="./img/logoPortfolio.PNG" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="#" class="logo">Meu<span>Portfólio</span></a>
+
+    <button class="menu-button" id="menuButton" aria-label="Abrir menu">
+      ☰
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <p class="eyebrow">Portfólio pessoal • Programação • Software • Sites</p>
+        <h1>Olá, eu sou <span>João Vitor Fadini</span>.</h1>
+        <p class="hero-text">
+          Este é meu espaço para organizar, apresentar e evoluir meus projetos de tecnologia.
+          Aqui você pode destacar sistemas, sites, estudos, protótipos e soluções criadas ao longo do tempo.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projetos" class="btn primary">Ver projetos</a>
+        </div>
+
+        <div class="stats">
+          <div>
+            <strong id="totalProjects">0</strong>
+            <span>Projetos</span>
+          </div>
+          <div>
+            <strong>HTML/CSS/JS</strong>
+            <span>Stack inicial</span>
+          </div>
+          <div>
+            <strong>100%</strong>
+            <span>Editável</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="card-header">
+          <span></span><span></span><span></span>
+        </div>
+        <pre><code>const portfolio = {
+  foco: "evolução contínua",
+  projetos: "sempre atualizados",
+  objetivo: "mostrar meu potencial"
+};</code></pre>
+      </div>
+    </section>
+
+    <section class="section" id="sobre">
+      <div class="section-title">
+        <p>Sobre mim</p>
+        <h2>Um portfólio pensado para crescer com você.</h2>
+      </div>
+
+      <div class="about-grid">
+        <article class="about-card">
+          <h3>Objetivo</h3>
+          <p>
+            Apresentar seus projetos de forma profissional, organizada e visualmente moderna,
+            mesmo usando apenas HTML, CSS e JavaScript.
+          </p>
+        </article>
+
+        <article class="about-card">
+          <h3>Projetos futuros</h3>
+          <p>
+            O portfólio está preparado com apenas um card modelo. Para criar novos projetos,
+            basta replicar o objeto no arquivo script.js.
+          </p>
+        </article>
+
+        <article class="about-card">
+          <h3>Próximos passos</h3>
+          <p>
+            No futuro, este portfólio pode evoluir para React, banco de dados, painel administrativo,
+            autenticação e deploy profissional.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projetos">
+      <div class="section-title">
+        <p>Biblioteca de projetos</p>
+        <h2>Meus projetos</h2>
+      </div>
+
+      <div class="toolbar">
+        <input type="search" id="searchInput" placeholder="Buscar projeto..." />
+        <select id="categoryFilter">
+          <option value="todos">Todas as categorias</option>
+          <option value="site">Site</option>
+          <option value="software">Software</option>
+          <option value="programacao">Programação</option>
+          <option value="estudo">Estudo</option>
+        </select>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid"></div>
+      <p class="empty-message" id="emptyMessage">Nenhum projeto encontrado.</p>
+    </section>
+
+    <section class="section contact-section" id="contato">
+      <div class="section-title">
+        <p>Contato</p>
+        <h2>Vamos conversar?</h2>
+      </div>
+
+      <div class="contact-card">
+        <p>
+          Personalize esta área com seu e-mail, LinkedIn, GitHub, WhatsApp ou currículo.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:jvfadini@gmail.com">E-mail</a>
+          <a href="https://www.linkedin.com/in/joão-vitor-fadini-3785b4310/" target="_blank">LinkedIn</a>
+          <a href="https://github.com/JVFS-dev" target="_blank">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Seu Nome. Portfólio desenvolvido com HTML, CSS e JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
